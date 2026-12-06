@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b0b335861919e234abde9878a88ac773
+timeCreated: 1517500440
+licenseType: Free
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Anim: {instanceID: 0}
+  - shot: {instanceID: 0}
+  - shotSpawn: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

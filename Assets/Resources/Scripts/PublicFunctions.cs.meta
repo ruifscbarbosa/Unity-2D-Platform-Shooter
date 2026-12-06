@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 023dee68d12ece04c84035f36921839f
+timeCreated: 1524129650
+licenseType: Free
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Crosshair: {instanceID: 0}
+  - P1Prefab: {instanceID: 0}
+  - P2Prefab: {instanceID: 0}
+  - temp: {instanceID: 0}
+  - Map: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

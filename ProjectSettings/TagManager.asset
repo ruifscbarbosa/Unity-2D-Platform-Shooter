@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Player 1
+  - Player 2
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Platform
+  - Player
+  - Airdrop
+  - Bullet
+  - Weapon
+  - Limits
+  - SideLimits
+  - PowerUp
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Platform
+    uniqueID: 1196862911
+    locked: 0
+  - name: PlatformSprite
+    uniqueID: 346370515
+    locked: 0
+  - name: Shield
+    uniqueID: 3905078153
+    locked: 0
+  - name: Player
+    uniqueID: 1906119117
+    locked: 0
+  - name: Airdrop
+    uniqueID: 3288818363
+    locked: 0
+  - name: Weapon
+    uniqueID: 303881989
+    locked: 0
+  - name: Bullet
+    uniqueID: 897865863
+    locked: 0

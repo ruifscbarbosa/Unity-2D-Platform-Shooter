@@ -1,0 +1,33 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+
+# IDE generated files
+.vs/
+.idea/
+*.sln
+*.csproj
+*.userprefs
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Compiled game
+/Game_Data/
+/Game.exe
+/UnityPlayer.dll
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
