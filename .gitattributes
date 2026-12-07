@@ -1,5 +1,2 @@
-# Exclude auxiliary files from language statistics
 * linguist-detectable=false
-
-# Detect C# source code
 *.cs linguist-detectable=true linguist-language=C#
